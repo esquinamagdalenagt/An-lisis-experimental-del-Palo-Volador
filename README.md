@@ -8,4 +8,3 @@ profesional; drones y cámaras, permitiendo el análisis del movimiento de un ba
 Se realizaron comparaciones en las variables fundamentales: l (largo
 de la cuerda), r (radio), z (altura), θ (ángulo cenital) y φ (ángulo azimutal), demostrando que existen
 discrepancias y coincidencias con el modelo físico teórico.
-xix
