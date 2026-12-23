@@ -1,10 +1,36 @@
-# Análisis-experimental-del-Palo-Volador
-Comparación de datos experimentales obtenidos de la réplica del Palo Volador impresa en 3D, el Palo Volador en Joyabaj, Quiché con la simulación de un modelo teórico, utilizando ajustes de regresión y un método de aprendizaje automático llamado regresión simbólica.
+# Análisis experimental del Palo Volador
 
-Se diseñó una estrategia innovadora de adquisición de datos experimentales mediante equipo
-profesional; drones y cámaras, permitiendo el análisis del movimiento de un bailarín en diferentes
-ángulos.
+## Resumen
 
-Se realizaron comparaciones en las variables fundamentales: l (largo
-de la cuerda), r (radio), z (altura), θ (ángulo cenital) y φ (ángulo azimutal), demostrando que existen
-discrepancias y coincidencias con el modelo físico teórico.
+Análisis comparativo del movimiento de un bailarín en el Palo Volador de Joyabaj, Quiché, mediante datos experimentales, una réplica impresa en 3D y simulaciones de un modelo físico teórico.
+
+El estudio combina técnicas de adquisición y procesamiento de datos experimentales, ajustes de regresión y aprendizaje automático mediante **regresión simbólica**, con el objetivo de identificar coincidencias y discrepancias entre el comportamiento observado y las predicciones del modelo teórico.
+
+## Adquisición de datos experimentales
+
+Se diseñó una estrategia de adquisición de datos utilizando equipo profesional, incluyendo drones y cámaras, para registrar y analizar el movimiento del bailarín desde diferentes ángulos.
+
+También se trabajó con una réplica del Palo Volador impresa en 3D, permitiendo realizar comparaciones entre el sistema experimental y el fenómeno físico estudiado.
+
+## Metodología
+
+Se analizaron y compararon los resultados experimentales y teóricos mediante:
+
+- Ajustes de regresión (para la comparación con el modelo teórico presentado en el artículo de referencia)
+- Modelado físico del movimiento.
+- Regresión simbólica como método de aprendizaje automático.
+- Comparación de variables cinemáticas y geométricas.
+
+## Variables analizadas
+
+Se estudiaron las siguientes variables fundamentales:
+
+- \(l\): longitud de la cuerda.
+- \(r\): radio.
+- \(z\): altura.
+- \(\theta\): ángulo cenital.
+- \(\phi\): ángulo azimutal.
+
+## Resultados
+
+El análisis permitió identificar discrepancias y coincidencias entre los datos experimentales y las predicciones del modelo físico teórico, proporcionando información sobre las limitaciones y el comportamiento del modelo utilizado.
