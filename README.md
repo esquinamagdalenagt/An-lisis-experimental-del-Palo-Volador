@@ -9,7 +9,7 @@ El estudio combina técnicas de adquisición y procesamiento de datos experiment
 ## Adquisición de datos experimentales
 
 Se diseñó una estrategia de adquisición de datos utilizando equipo profesional, incluyendo drones y cámaras, para registrar y analizar el movimiento del bailarín desde diferentes ángulos.
-![Palo Volador vista desde el cenit](pv.png)
+![Palo Volador vista desde el cenit](pv.PNG)
 
 También se trabajó con una réplica del Palo Volador impresa en 3D, permitiendo realizar comparaciones entre el sistema experimental y el fenómeno físico estudiado.
 
